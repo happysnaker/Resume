@@ -65,10 +65,9 @@ If you are using this repo as part of a job search, the fastest path is usually:
 
 The most common failure mode is **not** weak CSS — it is that the page still feels student-ish, generic, or disconnected from the GitHub profile behind it.
 
-If you want compact feedback on the **site + GitHub profile + pinned repos** together, the dedicated review page is here:
+If you want compact feedback on the **site + GitHub profile + pinned repos** together, see the [review page](https://happysnaker.github.io/review/):
 
 - current offer: **first paid request in July gets one extra public page / README in the same pass**
-- preview first: redacted sample audit in [github-profile-checklist](https://github.com/happysnaker/github-profile-checklist/blob/main/docs/redacted-audit-sample.md)
 - public issue privacy guardrail: do not paste private logs, credentials, QR codes, payment screenshots, internal URLs, or raw live integration output in public issues; use the intake replies first.
 
 ## Support
@@ -82,13 +81,6 @@ If this template saves you time, consider:
 Typical support fit for this repo:
 
 - **best payment note** — `Resume`
-## Related repos
-
-If you are polishing your public technical profile, these may also help:
-
-- **[github-profile-checklist](https://github.com/happysnaker/github-profile-checklist)** — practical checklist for making a GitHub profile feel more intentional and technical
-- **[production-readiness-checklist](https://github.com/happysnaker/production-readiness-checklist)** — useful if you want one public repo to read more like production-minded engineering work
-- **[backend-engineer-checklist](https://github.com/happysnaker/backend-engineer-checklist)** — broader backend roadmap for interview prep and skills positioning
 
 ## 中文说明
 
